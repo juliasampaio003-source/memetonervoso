@@ -1,0 +1,14 @@
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.AssemblyInfoInputs.cache
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.AssemblyInfo.cs
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.csproj.CoreCompileInputs.cache
+C:\Users\julia\OneDrive\Documentos\memetonervoso\bin\Debug\net10.0\memetonervoso.exe
+C:\Users\julia\OneDrive\Documentos\memetonervoso\bin\Debug\net10.0\memetonervoso.deps.json
+C:\Users\julia\OneDrive\Documentos\memetonervoso\bin\Debug\net10.0\memetonervoso.runtimeconfig.json
+C:\Users\julia\OneDrive\Documentos\memetonervoso\bin\Debug\net10.0\memetonervoso.dll
+C:\Users\julia\OneDrive\Documentos\memetonervoso\bin\Debug\net10.0\memetonervoso.pdb
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.dll
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\refint\memetonervoso.dll
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.pdb
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\memetonervoso.genruntimeconfig.cache
+C:\Users\julia\OneDrive\Documentos\memetonervoso\obj\Debug\net10.0\ref\memetonervoso.dll
